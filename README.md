@@ -4,6 +4,8 @@ An interactive dashboard for portfolio optimization on eight Indian stocks, buil
 
 Originally developed as an academic project, PortfolioLab was later refined with improved code structure, mathematical validation, error handling and documentation.
 
+**Live Demo:** [Explore PortfolioLab](https://portfoliolab-quant.streamlit.app)
+
 ## What it does
 
 - Downloads five years of adjusted closing prices for eight NSE stocks.
