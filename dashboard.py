@@ -435,7 +435,7 @@ with right:
         kind="stable"
     )
 
-    asset_col, weight_col = st.columns([0.5, 1.5])
+    asset_col, weight_col = st.columns([1, 1])
 
     asset_col.markdown("**Asset**")
     weight_col.markdown("**Weight**")
